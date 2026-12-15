@@ -1,6 +1,6 @@
 # NPU Analyze · 独立 Skill 设计
 
-[返回方案](README.md) · [指标字典](metrics.md)
+[返回方案](original.md) · [指标字典](metrics.md)
 
 ## 1. 交付边界
 

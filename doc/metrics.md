@@ -1,6 +1,6 @@
 # 指标字典与评分 V1.0
 
-[返回方案](README.md) · [Skill 数据约定](agent-design.md)
+[返回方案](original.md) · [Skill 数据约定](agent-design.md)
 
 每个字段使用稳定 ID。下表同一行的多个 ID 按顺序对应各项。多选项描述能力范围，不按勾选数量直接判断优劣。第一版为评审字典，正式开发时由同一份机器可读字典驱动网页、Skill 和导出。
 
